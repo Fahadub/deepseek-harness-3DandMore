@@ -1,0 +1,52 @@
+# Isolated V2 editor verification instance, port 13021.
+# Start: node --import tsx/esm apps/cli/src/bin.ts web --patch ./tools-suite/src/tests/verification.yml
+# All plugin sources point INTO this folder (v2 copy), not the original.
+- id: webserver
+  config:
+    host: 127.0.0.1
+    port: 13021
+- insert:
+    - id: tool-memory
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-memory.ts'
+    - id: tool-analysis
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-analysis.ts'
+    - id: tool-parallel
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-team.ts'
+    - id: tool-commands
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-commands.ts'
+    - id: tool-versions
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-versions.ts'
+    - id: tool-screenshot
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-screenshot.ts'
+    - id: tool-todos-sync
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-todos-sync.ts'
+    - id: tool-media
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-media.ts'
+    - id: tool-blender
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-blender.ts'
+    - id: tool-assets
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-assets.ts'
+    - id: tool-tripo
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-tripo.ts'
+    - id: tool-auto-continue
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-auto-continue.ts'
+    - id: tool-playtest
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/tool-playtest.ts'
+    - id: tool-http
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/hub-server.ts'
+    - id: tool-ui-inject
+      name: 'file:///C:/Users/DELL/Desktop/DeepSeek%20Harness%203D%20v2/tools-suite/src/ui-inject.ts'
+- id: tool-todo
+  disabled: false
+- id: llm
+  config:
+    providers:
+      openai:
+        apiKeyEnv: OPENAI_API_KEY
+        api: openai-completions
+        baseURL: https://api.openai.com/v1
+        models:
+          - id: gpt-6-astra
+            name: GPT-6 Astra
+            contextWindow: 200000
+            maxTokens: 32768
