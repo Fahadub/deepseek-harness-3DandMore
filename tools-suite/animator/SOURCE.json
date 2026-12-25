@@ -1,0 +1,28 @@
+{
+  "name": "Auto Animator",
+  "repository": "https://github.com/Fahadub/blender-auto-animator",
+  "version": "1.5.0",
+  "commit": "ff19c40de8168328939c67e76fa86812968bc3a6",
+  "files": {
+    "__init__.py": "dc26328b8d0c0e2471238054d1b7748ab500e14f16f7dda5db0cb4b6d6a98cc3",
+    "aa_atlas.py": "3dadb40bebd96409959e09f6ae2bc7ecf07a003f69dea52f351dcec397e42d01",
+    "aa_bake.py": "5ee9bd2f554658e5a4202fb9b64a5a27c778eb3bc31cced66d74cdf289b200ea",
+    "aa_blender.py": "27392fc788f7459b6aa1dc6236093c7506254af45c1c114b679de0dee0bd6bbe",
+    "aa_body.py": "02f5990dfea3ed18f7cdfa5bb0d30eaf1e3f38cd3b1673c08a86db5879a5f421",
+    "aa_cli.py": "15eb2a205ae0996f6233c1e64a827ecb17daa4ab42985ba8dcb3efe2e2f69abc",
+    "aa_core.py": "fe64b87d7db905e3fb46df269e40f8fdb8b0574cc304f7d06db8664d299bcbb7",
+    "aa_files.py": "d8a0a57f8a0c2b6a224fc9f45955b23fe4f47f11919f0522555f4b55b17dacad",
+    "aa_gait.py": "de529f404402f07a879f722f611afc2e2de758ee6cf636043f242d2e33f25fc5",
+    "aa_game.py": "dbda49e7a3f5f829e798ff3e07a1580dc7dbe0f8a24188b40ce968378bcdedde",
+    "aa_glb.py": "48331250e91a094e30cad47c421dccacc1f5f4b35f2cd18906fb598db2431677",
+    "aa_kind.py": "a14800f92623a852f5accdad10106f67d6ec8b38e05761ae32ae9cece8b6f153",
+    "aa_legs.py": "c5ac4f3581fe6c60d678eb759a47f3cc62e0d6dc0b823d339d7455da7e01cf0a",
+    "aa_limbs.py": "a44b2824e7d475ec8bed08556f39b87a30466ae9902996ed66d101cd094489a2",
+    "aa_moves.py": "2a34227c0bacfd745b96cff31aa6c0304c580a49b512c8efaac9fbca01e3b29c",
+    "aa_names.py": "96b364da903f0b7702a50afbbc0aeb70641a0d667f4772a5ce054611d8e35382",
+    "aa_pose.py": "4a9999e9ca59b0ab8bbf238a3b49836926d63d90ea9aaa25e46d937949f9efb7",
+    "aa_repair.py": "45e4fe25bdf223acd67dbdce4a589585223665896de2192cd2d21bf326951d7f",
+    "aa_skin.py": "b0d6508329bfe35e7447435a752f14813fdc87e84f49570ed8be013d7f04b16a",
+    "aa_ui.py": "a011c85028e4fa78faf52a15cefee4a30bbc9a3dc495adfc4df79fc2117c8070"
+  }
+}

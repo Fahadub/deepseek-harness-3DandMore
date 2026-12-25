@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مركز الأدوات</title>
+<style>/*UI_KIT*/</style>
+<link rel="stylesheet" href="/tools/web/hub.css">
+<script>/*UI_BOOT*/</script>
+<script>var WS = /*WORKSPACES*/;</script>
+<script type="importmap">/*THREE_IMPORTMAP*/</script>
+</head>
+<body>
+<svg hidden aria-hidden="true">
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4zM12 21.2V12M12 12 4 7.4M12 12l8-4.6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/></symbol>
+  <symbol id="i-motion" viewBox="0 0 24 24"><circle cx="13.6" cy="4.7" r="1.9"/><path d="M12.8 8.4 9.6 13l3.6 2.3-1.4 5M9.6 13l-3.9 4.7M8 9.8l4.8-1.4 2.7 3 3 .3"/></symbol>
+  <symbol id="i-kit" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+  <symbol id="i-js" viewBox="0 0 24 24"><path d="M12 3 21 19.5H3zM12 19.5 7.5 11.2h9z"/></symbol>
+  <symbol id="i-godot" viewBox="0 0 24 24"><path d="M7 7V4.6l2.5 1.2L12 3.6l2.5 2.2L17 4.6V7M5 9.5H3.2v4.3H5M19 9.5h1.8v4.3H19M5 8.6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7a4.2 4.2 0 0 1-4.2 4.2H9.2A4.2 4.2 0 0 1 5 15.6zM7.4 16.3h2.2v1.2h4.8v-1.2h2.2"/><circle cx="9.2" cy="12" r="1"/><circle cx="14.8" cy="12" r="1"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3.5H7A1.5 1.5 0 0 0 5.5 5v14A1.5 1.5 0 0 0 7 20.5h10a1.5 1.5 0 0 0 1.5-1.5V8zM14 3.5V8h4.5M9 13h6M9 16.5h6"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M4 4l16 16M9.6 6.1A9.6 9.6 0 0 1 12 5.8c6 0 9.5 6.2 9.5 6.2a17 17 0 0 1-2.7 3.3M6.4 7.9A16.6 16.6 0 0 0 2.5 12S6 18.2 12 18.2a9 9 0 0 0 4-.9M9.9 10a3 3 0 0 0 4.1 4.2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20.5 20.5-4.9-4.9"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1L3.5 8.3M3.5 3.5v4.8h4.8M12 7.5V12l3 3"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.4"/><circle cx="6" cy="18" r="2.4"/><circle cx="18" cy="8" r="2.4"/><path d="M6 8.4v7.2M18 10.4c0 4-4.5 4.8-9 4.8"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3.5" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="16.5" y="4" width="4" height="13" rx="1.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3.5l1.7 4.8 4.8 1.7-4.8 1.7L12 16.5l-1.7-4.8L5.5 10l4.8-1.7zM18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.8 19.5 5.6v5.1c0 4.9-3.1 8.9-7.5 10.5-4.4-1.6-7.5-5.6-7.5-10.5V5.6zM8.9 11.6l2.2 2.2 4-4.2"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.8"/><path d="m20.5 20.5-4.6-4.6M11 8v6M8 11h6"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 8-6-16-3 8H2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7.5l9 6 9-6"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7A1.5 1.5 0 0 1 5 5.5h4l2 2.5h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/></symbol>
+  <symbol id="i-folderplus" viewBox="0 0 24 24"><path d="M3.5 7A1.5 1.5 0 0 1 5 5.5h4l2 2.5h8a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5zM12 10.8v5M9.5 13.3h5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3.5V15M7.5 10.5 12 15l4.5-4.5M4 20.5h16"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18.5 13.5V20h-13V6.5H12"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M12 7l6.8 0M12 12h8.5M12 17h6.8"/></symbol>
+  <symbol id="i-waves" viewBox="0 0 24 24"><path d="M3 8c3-3.5 6 3.5 9 0s6-3.5 9 0M3 13c3-3.5 6 3.5 9 0s6-3.5 9 0M3 18c3-3.5 6 3.5 9 0s6-3.5 9 0"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-fold" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M15.5 8.5V6.7a2.2 2.2 0 0 0-2.2-2.2H6.7a2.2 2.2 0 0 0-2.2 2.2v6.6a2.2 2.2 0 0 0 2.2 2.2h1.8"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 6.8V4.5h5v2.3M6.5 7.2l.9 12.3h9.2l.9-12.3M10.2 11v5M13.8 11v5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4.5 19.5l.9-4L16 4.9a1.6 1.6 0 0 1 2.3 0l.8.8a1.6 1.6 0 0 1 0 2.3L8.5 18.6z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a.9.9 0 0 0 1.4.8l11-7.2a.9.9 0 0 0 0-1.5l-11-7.2A.9.9 0 0 0 7 4.8z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.4 2.6 5.2 13.2c-.4.5 0 1.2.6 1.2h4.6l-1.2 6.7c-.1.8.8 1.2 1.3.6l8.3-10.7c.4-.5 0-1.2-.6-1.2h-4.5l1.1-6.6c.1-.8-.9-1.2-1.4-.6z"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.4-2h5.2L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3.5" y="6" width="12" height="12" rx="2.2"/><path d="M15.5 10.5l5-2.8v8.6l-5-2.8"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7M20 4v4.7h-4.7M20 12a8 8 0 0 1-13.7 5.6L4 15.3M4 20v-4.7h4.7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="4"/><path d="M11 12.5 19.5 4M16 7.5l2.8 2.8M13.5 10l2 2"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.7"/><path d="M4 17l5-4.5 3.5 3L16 12l4.5 4"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v9H4zM13 4h7v5h-7zM13 11h7v9h-7zM4 15h7v5H4z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5.5 15.5 12 9 18.5"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></symbol>
+  <symbol id="i-tablet" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.2"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.8" width="10" height="18.4" rx="2.2"/><path d="M11 18.2h2"/></symbol>
+</svg>
+
+<div class="app" id="app">
+<div class="veil" id="sbVeil"></div>
+<aside class="sb" id="sb">
+  <div class="sb-top">
+    <span class="logo"><svg class="ic"><use href="#i-cube"/></svg></span>
+    <span class="name">مركز الأدوات</span>
+    <button type="button" class="sb-fold" id="sbFold" title="طي القائمة"><svg class="ic"><use href="#i-fold"/></svg></button>
+  </div>
+  <button type="button" class="find" id="palBtn" title="بحث سريع في كل شيء"><svg class="ic"><use href="#i-search"/></svg><span>بحث سريع</span><kbd>Ctrl K</kbd></button>
+  <select id="wsSel" title="مساحة العمل" aria-label="مساحة العمل"></select>
+
+  <nav class="sb-nav" id="tabs">
+    <i class="pill" id="pill"></i>
+    <button type="button" class="sb-item on" data-t="overview"><svg class="ic"><use href="#i-home"/></svg><span>نظرة عامة</span></button>
+    <div class="sb-sec">الإنشاء</div>
+    <button type="button" class="sb-item" data-t="animate"><svg class="ic"><use href="#i-motion"/></svg><span>استوديو الحركة</span><b class="count" id="nAnim" hidden></b></button>
+    <button type="button" class="sb-item" data-t="tripo"><svg class="ic"><use href="#i-cube"/></svg><span>أصول 3D</span></button>
+    <button type="button" class="sb-item" data-t="arsenal"><svg class="ic"><use href="#i-kit"/></svg><span>ترسانة 250 أداة</span></button>
+    <button type="button" class="sb-item" data-t="studio"><svg class="ic"><use href="#i-js"/></svg><span>استوديو JS</span></button>
+    <button type="button" class="sb-item" data-t="godot"><svg class="ic"><use href="#i-godot"/></svg><span>استوديو Godot</span></button>
+    <div class="sb-sec">المشروع</div>
+    <button type="button" class="sb-item" data-t="files"><svg class="ic"><use href="#i-file"/></svg><span>الملفات والمحرر</span></button>
+    <button type="button" class="sb-item" data-t="preview"><svg class="ic"><use href="#i-eye"/></svg><span>المعاينة الحية</span></button>
+    <button type="button" class="sb-item" data-t="search"><svg class="ic"><use href="#i-search"/></svg><span>البحث في الملفات</span></button>
+    <button type="button" class="sb-item" data-t="kanban"><svg class="ic"><use href="#i-board"/></svg><span>لوحة كانبان</span></button>
+    <button type="button" class="sb-item" data-t="versions"><svg class="ic"><use href="#i-history"/></svg><span>سجل الإصدارات</span></button>
+    <button type="button" class="sb-item" data-t="git"><svg class="ic"><use href="#i-git"/></svg><span>Git</span></button>
+    <div class="sb-sec">الوكلاء</div>
+    <button type="button" class="sb-item" data-t="agents"><svg class="ic"><use href="#i-spark"/></svg><span>الوكلاء التلقائيون</span></button>
+    <button type="button" class="sb-item" data-t="guardian"><svg class="ic"><use href="#i-shield"/></svg><span>وكيل الصيانة</span><b class="count warn" id="nGuard" hidden></b></button>
+    <button type="button" class="sb-item" data-t="research"><svg class="ic"><use href="#i-lab"/></svg><span>وكيل الباحث</span></button>
+    <div class="sb-sec">أدوات أخرى</div>
+    <button type="button" class="sb-item" data-t="tester"><svg class="ic"><use href="#i-pulse"/></svg><span>مختبر API</span></button>
+    <button type="button" class="sb-item" data-t="email"><svg class="ic"><use href="#i-mail"/></svg><span>إرسال بالبريد</span></button>
+  </nav>
+
+  <div class="sb-foot">
+    <select id="langSel" title="اللغة" aria-label="اللغة"><option value="ar">العربية</option><option value="en">English</option><option value="zh">中文</option></select>
+    <button type="button" class="ui-btn icon" id="themeBtn"><svg class="ic"><use href="#i-auto"/></svg></button>
+    <button type="button" class="ui-btn icon" id="motionBtn"><svg class="ic"><use href="#i-waves"/></svg></button>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="topbar">
+    <button type="button" class="ui-btn icon only-phone" id="sbOpen" title="القائمة"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <div class="head"><h1 id="pageTitle">نظرة عامة</h1><span class="desc" id="pageDesc">صحة الخادم والإحصاءات</span></div>
+    <span class="path" id="wsPath"></span>
+    <button type="button" class="ui-btn icon only-frame" id="frameOut" title="فتح في نافذة مستقلة"><svg class="ic"><use href="#i-out"/></svg></button>
+    <button type="button" class="ui-btn icon" id="openProjBtn" title="فتح مشروع جديد"><svg class="ic"><use href="#i-folderplus"/></svg></button>
+    <button type="button" class="ui-btn icon" id="zipBtn" title="تحميل المشروع ZIP"><svg class="ic"><use href="#i-down"/></svg></button>
+    <a class="ui-btn" href="/" target="_blank" title="الواجهة الرئيسة"><svg class="ic"><use href="#i-chat"/></svg><span>المحادثة</span></a>
+  </div>
+  <div class="content" id="content"><div class="wrap">
+
+  <section class="tab on" id="tab-overview">
+    <div class="hero">
+      <div class="hero-text"><h2>ماذا تصنع اليوم؟</h2><p>ابدأ من أي بطاقة، أو اضغط Ctrl K للوصول إلى أي أداة أو مجسم أو صفحة.</p></div>
+      <div class="parade" id="parade" aria-hidden="true"></div>
+    </div>
+    <div class="quick ui-stagger" id="quick">
+      <button type="button" data-go="animate" style="--i:0;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-motion"/></svg></i><b>حرّك مجسمًا</b><span>مجسم ساكن يصبح متحركًا بحتى 16 حركة</span></button>
+      <button type="button" data-go="tripo" style="--i:1;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-cube"/></svg></i><b>معرض المجسمات</b><span id="quickModels">استعرض وعاين واربط بالوكيل</span></button>
+      <button type="button" data-go="arsenal" style="--i:2;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-kit"/></svg></i><b>شغّل أداة</b><span>195 أداة تعمل من هنا بضغطة واحدة</span></button>
+      <button type="button" data-go="preview" style="--i:3;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-eye"/></svg></i><b>عاين مشروعك</b><span>على شاشة أو لوحي أو هاتف</span></button>
+      <button type="button" data-go="studio" style="--i:4;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-js"/></svg></i><b>استوديو JS</b><span>رتّب المشهد بيدك واحصل على الكود</span></button>
+      <button type="button" data-go="godot" style="--i:5;--c:var(--dsw-alias-label-primary)"><i><svg class="ic"><use href="#i-godot"/></svg></i><b>استوديو Godot</b><span>افتح المشروع في المحرر الرسمي</span></button>
+    </div>
+    <div class="card" id="recentCard" hidden><div class="row tight"><h3>آخر ما تحرّك</h3><span class="spacer"></span><button type="button" class="ui-btn small" data-go="animate">عرض الكل</button></div><div class="recent" id="recent"></div></div>
+    <div class="grid g-stats ui-stagger" id="healthCards"></div>
+    <div class="grid g-half">
+      <div class="card" id="acCard">
+        <div class="row tight"><h3 id="acTitle">استئناف تلقائي عند تجدد الحدود</h3><span class="spacer"></span><label class="switch"><input type="checkbox" id="acEnabled"><i></i><span id="acOnLabel">مفعّل</span></label></div>
+        <p class="hint" id="acHint">عندما يصطدم أي نموذج بحدود الاستخدام، يفهم الوكيل مدة التجدد ويسلّح هذا العداد — وبعد انتهائها تستأنف الجلسة تلقائياً حتى العدد المحدد أعلاه. يعمل على الخادم حتى مع إغلاق المتصفح.</p>
+        <div class="row">
+          <label class="f in" for="acRetries">عدد مرات الاستئناف</label><input type="number" id="acRetries" min="1" max="100" value="1" style="width:74px" title="كم مرة يستأنف النموذج تلقائياً بعد تجدد حدوده — اكتب أي عدد من 1 إلى 100">
+          <label class="f in" for="acMinutes">مدة التجدد (دقائق)</label><input type="number" id="acMinutes" min="1" max="1440" value="60" style="width:84px" title="المدة الافتراضية حتى تجدد حدود النموذج — يستخدمها العداد إن لم يعرف النموذج مدته بدقة">
+          <button type="button" class="ui-btn" id="acSave">حفظ</button><button type="button" class="ui-btn danger" id="acCancel" style="display:none">إلغاء العداد</button>
+        </div>
+        <div class="row tight"><span class="note" id="acStatus"></span><b class="clock" id="acCountdown"></b></div>
+      </div>
+      <div class="card" id="toolsCard"><h3>متاح أيضاً للوكيل داخل الجلسات</h3><p class="hint">أدوات وأوامر يفهمها الوكيل تلقائياً أثناء عمله</p><div class="seg wide" id="toolGroups"></div><div class="chips" id="toolChips"></div></div>
+    </div>
+  </section>
+
+  <section class="tab bleed" id="tab-animate" data-src="/tools/animate?embed=1"></section>
+  <section class="tab bleed" id="tab-studio" data-src="/tools/studio"></section>
+  <section class="tab bleed" id="tab-godot" data-src="/tools/godot"></section>
+
+  <section class="tab" id="tab-tripo">
+    <div class="seg sub" id="subs3d">
+      <button type="button" class="on" data-sub="gallery"><svg class="ic"><use href="#i-grid"/></svg><span>المعرض</span></button>
+      <button type="button" data-sub="plan"><svg class="ic"><use href="#i-spark"/></svg><span>الخطة والتوليد</span></button>
+      <button type="button" data-sub="images"><svg class="ic"><use href="#i-image"/></svg><span>الصور المولدة</span></button>
+      <button type="button" data-sub="setup"><svg class="ic"><use href="#i-key"/></svg><span>المحركات والمفاتيح</span></button>
+    </div>
+    <div class="sub-page on" id="sub-gallery">
+      <div class="card linkbar" id="assetsCard">
+        <label class="switch big"><input type="checkbox" id="assetsLinkToggle"><i></i><span id="assetsLinkLabel">ربط الأصول مع الذكاء الاصطناعي</span></label>
+        <p class="hint">الذكاء الاصطناعي لا يستخدم الأصول الجاهزة في أي طلب إلا إذا ذكرتها له صراحةً أو فعّلت هذا الربط. أي مجسم تخفيه أو تحذفه يتجاوزه النموذج تلقائياً.</p>
+      </div>
+      <div class="tools-row">
+        <label class="field-ic"><svg class="ic"><use href="#i-search"/></svg><input type="search" id="glbGallerySearch" placeholder="ابحث بالاسم…" autocomplete="off"></label>
+        <select id="glbGalleryFilter"><option value="all">الكل</option><option value="moving">متحركة</option><option value="still">ساكنة</option><option value="visible">الظاهرة للنموذج</option><option value="hidden">المخفية عن النموذج</option></select>
+        <select id="glbGallerySort"><option value="group">حسب المجموعة</option><option value="name">حسب الاسم</option><option value="new">الأحدث أولًا</option><option value="light">الأخف أولًا</option></select>
+        <button type="button" class="ui-btn" id="glbUnhideAllBtn" style="display:none">إظهار الكل</button>
+        <span class="note" id="glbGalleryStats"></span>
+      </div>
+      <div class="chips scroll" id="glbGroups"></div>
+      <div id="glbGalleryGrid" class="gallery"></div>
+      <details class="card more" id="foldersCard"><summary>مجلدات الأصول الجاهزة <span class="note" id="assetsMeta"></span></summary>
+        <div class="row"><input type="text" id="assetsPathInput" class="ltr" placeholder="C:\Users\me\Desktop\my-models" title="أي مجلد على الجهاز — يُفحص تلقائياً عن مجسمات GLB/FBX/OBJ وصور PNG/JPG"><button type="button" class="ui-btn" id="assetsAddBtn">إضافة مجلد</button></div>
+        <div id="assetsList"></div>
+      </details>
+    </div>
+    <div class="sub-page" id="sub-plan">
+      <div class="card">
+        <div class="row tight"><h3>خطة الأصول ثلاثية الأبعاد</h3><span class="note" id="tripoMeta"></span></div>
+        <p class="hint">الخطة الحقيقية يبنيها الوكيل من وصف لعبتك، ثم يولّد كل أصل بأداة tripo_generate ويراقبه بصرياً قبل الاعتماد.</p>
+        <div class="row"><label class="f in" for="tripoCount">سقف الأصول</label><select id="tripoCount" class="fit"><option>10</option><option>20</option><option>30</option><option>50</option><option>100</option><option>200</option></select>
+          <button type="button" class="ui-btn" id="tripoPlanBtn">إنشاء خطة اختبار</button><button type="button" class="ui-btn" id="tripoRefresh">تحديث</button></div>
+        <div class="row"><label class="f in" for="capHard">سقف إجباري من المستخدم</label><input type="number" id="capHard" min="1" max="200" placeholder="بلا سقف" style="width:92px" title="الحد الأقصى للمجسمات الذي يُمنع الذكاء الاصطناعي من تجاوزه نهائياً — اتركه فارغاً لتعطيله. عند الحاجة لمزيد يبني الأساسيات فقط ويخبرك كم متبقياً لإكمال المشروع"><button type="button" class="ui-btn" id="capSave">تثبيت السقف</button></div>
+      </div>
+      <div id="tripoPlanWrap" style="display:none"><div class="card"><h3>دليل الأسلوب الموحد</h3><p class="hint pre" id="tripoBible"></p></div><div class="card flat"><table id="tripoTable"><thead><tr><th>الأصل</th><th>الحالة</th><th>الملف</th><th></th></tr></thead><tbody></tbody></table></div></div>
+      <div class="card" id="guideCard"><div class="row tight"><h3>كتيب تعليمات 3D</h3><span class="spacer"></span><button type="button" class="ui-btn primary" id="guideOpen"><svg class="ic"><use href="#i-book"/></svg><span>فتح الكتيب</span></button></div><p class="hint">برومتات تخيلية لعملاء افتراضيين — تعلّم كتابة برومبت لعبة ناجح قبل أن تطلب من الوكيل</p></div>
+    </div>
+    <div class="sub-page" id="sub-images"><div class="card" id="genImagesCard"><h3>الصور المولدة</h3><p class="hint">كل صورة ولّدها الوكيل أو لقطات التحقق — انقر للعرض الكامل</p><div class="shots" id="genImages"></div></div></div>
+    <div class="sub-page" id="sub-setup">
+      <div class="card" id="enginesCard">
+        <div class="row tight"><h3>محركات المعالجة — Blender وGodot</h3><span class="note" id="enginesJob"></span></div>
+        <p class="hint">محركان اختياريان يعملان رأسياً بدون أي إضافات: Blender يعالج المجسمات ويحرّكها، وGodot يستورد الناتج ويشغّل اللعبة. التنزيل يحدث مرة واحدة فقط ويبقى بعد التحديثات.</p>
+        <div class="engine"><b>Blender</b><span class="note" id="blenderState">جارٍ الفحص…</span><button type="button" class="ui-btn" id="blenderDl" title="ينزّل Blender 4.5 LTS الرسمي (نسخة محمولة ~350MB) إلى tools-suite/blender — لمرة واحدة">تنزيل الآن</button></div>
+        <div class="engine"><b>Godot</b><span class="note" id="godotState">جارٍ الفحص…</span><button type="button" class="ui-btn" id="recordGameBtn" title="يسجل فيديو للعبة Godot بجودة 30fps — يفتح المجلد عند الانتهاء"><svg class="ic"><use href="#i-film"/></svg><span>سجل فيديو</span></button><button type="button" class="ui-btn" id="godotDl" title="ينزّل Godot 4.7.2 الرسمي (~180MB) إلى tools-suite/godot — لمرة واحدة">تنزيل الآن</button></div>
+      </div>
+      <div class="card" id="tripoKeyCard">
+        <div class="row tight"><h3>مفتاح Tripo API</h3><span class="note" id="tripoKeyStatus"></span></div>
+        <p class="hint">احفظ مفتاحك هنا مرة واحدة: يُفعَّل فوراً في كل أدوات توليد المجسمات ويبقى بعد إعادة تشغيل الخادم. لا يُعرض كاملاً أبداً — مموّهاً فقط.</p>
+        <div class="row"><input type="password" id="tripoKeyInput" class="ltr mono" placeholder="tsk_…" autocomplete="off" spellcheck="false" title="مفتاح Tripo من لوحة التحكم — يبدأ عادة بـ tsk_"><button type="button" class="ui-btn primary" id="tripoKeySave" title="يخزّن المفتاح على هذا الجهاز ويفعّله فوراً في كل أدوات التوليد">حفظ المفتاح</button><button type="button" class="ui-btn" id="tripoKeyTest" title="يتصل بخدمة Tripo ويتأكد أن المفتاح مقبول — بدون استهلاك كردت">اختبار المفتاح</button><button type="button" class="ui-btn" id="tripoKeyShow">إظهار</button></div>
+        <span class="note" id="tripoKeyResult"></span>
+      </div>
+      <div class="card" id="imggenCard">
+        <div class="row tight"><h3>توليد الصور المرجعية</h3><span class="note" id="igStatus"></span></div>
+        <p class="hint">قبل توليد أي مجسم سيسألك الوكيل: أرفق صورك أم نولّد صورًا مرجعية بهذا المزود؟ الصور تظهر هنا في «الصور المولّدة» لتوافق عليها أو ترفضها — والوكيل لن يولّد المجسم قبل قرارك. بلا مفتاح؟ سيذكّرك نصًا أنه غير متوفر ويمضي بخياري الإرفاق أو التوليد المباشر.</p>
+        <div class="grid g-half slim"><div><label class="f" for="igUrl">المزود (Base URL)</label><input type="text" id="igUrl" class="ltr" placeholder="https://api.openai.com/v1" title="أي مزود متوافق مع OpenAI Images — اكتب رابط الأساس فقط"></div><div><label class="f" for="igModel">النموذج</label><input type="text" id="igModel" class="ltr" placeholder="gpt-image-1"></div></div>
+        <div class="row"><input type="password" id="igKey" class="ltr mono" placeholder="مفتاح المزود sk-…" autocomplete="off"><button type="button" class="ui-btn primary" id="igSave">حفظ الإعدادات</button><button type="button" class="ui-btn" id="igTest">اختبار المفتاح</button></div>
+        <span class="note" id="igResult"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-arsenal">
+    <div class="grid g-stats four" id="arsenalStats"></div>
+    <div class="tools-row">
+      <label class="field-ic"><svg class="ic"><use href="#i-search"/></svg><input id="arsenalQ" type="search" placeholder="ابحث في 250 أداة 3D و2D…" autocomplete="off"></label>
+      <select id="arsenalDim"><option value="all">الكل (250)</option><option value="3d">أدوات 3D</option><option value="2d">أدوات 2D</option><option value="core">أدوات الهندسة</option></select>
+      <label class="switch"><input type="checkbox" id="arsenalRunnable"><i></i><span>تعمل من هنا فقط</span></label>
+      <span class="note" id="arsenalCount">250</span>
+    </div>
+    <div class="chips scroll" id="arsenalDomains"></div>
+    <p class="hint">جميع الأدوات الـ 250 مساعدة مرنة بلا حصر بتصميم أو نمط معين — يختار منها الذكاء الاصطناعي بحرية لبناء أي عالم 3D أو 2D بأعلى معايير السوق.</p>
+    <div id="arsenalGrid" class="cards"></div>
+  </section>
+
+  <section class="tab" id="tab-files">
+    <div class="split">
+      <div class="treebox">
+        <label class="field-ic"><svg class="ic"><use href="#i-search"/></svg><input type="search" id="treeQ" placeholder="تصفية الملفات…" autocomplete="off"></label>
+        <div class="tree" id="tree" role="tree"></div>
+        <div class="row tight"><button type="button" class="ui-btn small" id="newFileBtn"><svg class="ic"><use href="#i-plus"/></svg><span>ملف جديد</span></button><button type="button" class="ui-btn small" id="newDirBtn"><svg class="ic"><use href="#i-folderplus"/></svg><span>مجلد جديد</span></button></div>
+      </div>
+      <div class="composer">
+        <div class="bar"><span class="path" id="editPath"></span><i class="dirty" id="dirty" hidden title="تغييرات غير محفوظة"></i><span class="note" id="fileInfo"></span></div>
+        <div class="viewfile" id="viewFile" hidden></div>
+        <textarea id="editor" class="code" spellcheck="false" placeholder="اختر ملفاً من الشجرة لعرضه وتحريره"></textarea>
+        <div class="bar"><button type="button" class="ui-btn primary" id="saveBtn" disabled><span>حفظ</span><kbd>Ctrl S</kbd></button><button type="button" class="ui-btn" id="reloadBtn" disabled>إعادة تحميل</button><button type="button" class="ui-btn" id="dlFileBtn" disabled>تنزيل</button><span class="spacer"></span><button type="button" class="ui-btn" id="renameBtn" disabled>إعادة تسمية</button><button type="button" class="ui-btn danger" id="deleteBtn" disabled>حذف</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-preview">
+    <div class="tools-row">
+      <input type="text" id="previewPath" class="ltr grow" list="htmlFiles" placeholder="index.html"><datalist id="htmlFiles"></datalist>
+      <button type="button" class="ui-btn primary" id="previewBtn"><svg class="ic"><use href="#i-refresh"/></svg><span>تحديث المعاينة</span></button>
+      <div class="seg" id="devices"><button type="button" class="on" data-w="0" title="شاشة"><svg class="ic"><use href="#i-screen"/></svg></button><button type="button" data-w="820" title="لوحي"><svg class="ic"><use href="#i-tablet"/></svg></button><button type="button" data-w="390" title="هاتف"><svg class="ic"><use href="#i-phone"/></svg></button></div>
+      <button type="button" class="ui-btn" id="shotBtn" title="التقاط لقطة للصفحة المعروضة وتحليلها بصرياً"><svg class="ic"><use href="#i-camera"/></svg><span>التقاط لقطة</span></button>
+      <button type="button" class="ui-btn icon" id="previewOut" title="فتح في نافذة مستقلة"><svg class="ic"><use href="#i-out"/></svg></button>
+    </div>
+    <div class="device" id="device"><iframe id="previewFrame" class="frame" title="preview"></iframe></div>
+    <div class="card" id="shotCard" style="display:none"><h3>آخر لقطة</h3><p class="hint" id="shotMeta"></p><img id="shotImg" alt=""></div>
+  </section>
+
+  <section class="tab" id="tab-kanban">
+    <div class="tools-row"><input type="text" id="kNew" class="grow" placeholder="مهمة جديدة…"><select id="kCol"><option value="todo">قادم</option><option value="doing">جاري</option><option value="done">منجز</option></select><button type="button" class="ui-btn primary" id="kAdd"><svg class="ic"><use href="#i-plus"/></svg><span>إضافة</span></button></div>
+    <div class="kanban"><div class="kcol" data-col="todo"><h3><span>قادم</span><b></b></h3><div class="kdrop"></div></div><div class="kcol" data-col="doing"><h3><span>جاري</span><b></b></h3><div class="kdrop"></div></div><div class="kcol" data-col="done"><h3><span>منجز</span><b></b></h3><div class="kdrop"></div></div></div>
+    <div class="card"><div class="row tight"><h3>مهام الوكيل</h3><span class="note" id="atMeta"></span><span class="spacer"></span><button type="button" class="ui-btn small" id="atRefresh"><svg class="ic"><use href="#i-refresh"/></svg><span>مزامنة</span></button></div><div class="todos" id="atBoard"></div></div>
+  </section>
+
+  <section class="tab" id="tab-search">
+    <div class="tools-row"><label class="field-ic"><svg class="ic"><use href="#i-search"/></svg><input type="search" id="sq" placeholder="ابحث في محتوى ملفات مساحة العمل…"></label><button type="button" class="ui-btn primary" id="sGo">بحث</button></div>
+    <p class="note" id="sMeta"></p>
+    <div class="card flat"><table id="sTable"><thead><tr><th>الملف</th><th>السطر</th><th>المقتطف</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="tab" id="tab-tester"><div class="card">
+    <div class="row"><select id="tMethod" class="fit"><option>GET</option><option>POST</option><option>PUT</option><option>PATCH</option><option>DELETE</option></select><input type="text" id="tUrl" class="ltr grow" placeholder="http://localhost:3000/api/…"><button type="button" class="ui-btn primary" id="tSend">إرسال</button></div>
+    <label class="f" for="tHeaders">الترويسات (JSON)</label><textarea id="tHeaders" class="code" style="min-height:64px">{ "Content-Type": "application/json" }</textarea>
+    <label class="f" for="tBody">الجسم (للـ POST/PUT/PATCH)</label><textarea id="tBody" class="code" style="min-height:84px"></textarea>
+    <p class="note mono ltr" id="tMeta"></p><pre class="code" id="tOut"></pre>
+  </div></section>
+
+  <section class="tab" id="tab-versions">
+    <div class="tools-row"><input type="text" id="vFilter" class="ltr grow" placeholder="تصفية بالمسار (اختياري)"><button type="button" class="ui-btn primary" id="vRefresh">تحديث</button></div>
+    <div class="card flat"><table id="vTable"><thead><tr><th>الملف</th><th>الوقت</th><th>السبب</th><th>الحجم</th><th></th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="tab" id="tab-agents">
+    <div class="tools-row"><button type="button" class="ui-btn primary" id="aRefresh">تحديث</button><span class="note">الوكلاء التلقائيون يعملون على الخادم ويستمرون حتى مع إغلاق المتصفح — يُطلَقون من جلسة عبر أداة auto_agent</span></div>
+    <div class="card flat"><table id="aTable"><thead><tr><th>المعرف</th><th>الهدف</th><th>الحالة</th><th>الجولات</th><th></th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="tab" id="tab-email"><div class="grid g-half">
+    <div class="card"><h3>إعدادات SMTP</h3><p class="hint">تُحفظ محلياً في مساحة العمل</p>
+      <label class="f" for="mHost">الخادم</label><input type="text" id="mHost" class="ltr" placeholder="smtp.gmail.com">
+      <label class="f" for="mPort">المنفذ</label><input type="text" id="mPort" class="ltr" value="465">
+      <label class="switch" style="margin-top:12px"><input type="checkbox" id="mSecure" checked><i></i><span>SSL مباشر (465) — أزلها لـ STARTTLS (587)</span></label>
+      <label class="f" for="mUser">المستخدم</label><input type="text" id="mUser" class="ltr" autocomplete="off">
+      <label class="f" for="mPass">كلمة المرور / App Password</label><input type="password" id="mPass" class="ltr" autocomplete="new-password">
+      <label class="f" for="mFromName">اسم المرسل</label><input type="text" id="mFromName" value="الأدوات">
+      <label class="f" for="mFromAddr">بريد المرسل</label><input type="text" id="mFromAddr" class="ltr">
+      <div class="row"><button type="button" class="ui-btn primary" id="mSave">حفظ الإعدادات</button></div></div>
+    <div class="card"><h3>إرسال المشروع</h3><p class="hint">يُضغط المشروع (بدون node_modules) ويُرسل مرفقاً</p>
+      <label class="f" for="mTo">بريد المستلم</label><input type="text" id="mTo" class="ltr" placeholder="someone@example.com">
+      <div class="row"><button type="button" class="ui-btn primary" id="mSend">إرسال ZIP المشروع</button></div><pre class="code" id="mOut" style="min-height:80px"></pre></div>
+  </div></section>
+
+  <section class="tab" id="tab-git">
+    <div class="tools-row"><button type="button" class="ui-btn" id="gStatus">الحالة</button><button type="button" class="ui-btn" id="gDiff">الفرق</button><input type="text" id="gMsg" class="grow" placeholder="رسالة الالتزام"><button type="button" class="ui-btn primary" id="gCommit">Commit</button></div>
+    <pre class="code diff" id="gOut"></pre>
+  </section>
+
+  <section class="tab" id="tab-guardian">
+    <div class="card">
+      <div class="row tight"><h3>وكيل الصيانة الذاتية</h3><span class="note" id="gdStatus"></span><span class="spacer"></span><label class="switch"><input type="checkbox" id="gdEnabled"><i></i><span id="gdOnLabel">مفعّل</span></label></div>
+      <p class="hint">يراقب وكيل الصيانة بنية المشروع من الخارج: يكشف الأعطال المعروفة (فشل توليد المجسمات، الصور القاتلة في سجلات الجلسات، الأخطاء الحمراء المتكررة، العمل المتوقف) ويقترح الإصلاح. إصلاحات الملفات تبقى بقبولك مع تراجع.</p>
+      <div class="row"><label class="f in" for="gdInterval">فترة الإشراف</label><select id="gdInterval" class="fit"><option>10</option><option selected>15</option><option>20</option></select><span class="note" id="gdUnit">دقيقة</span>
+        <label class="f in" for="gdStall">دقائق صمت الجلسة قبل طلب الإكمال</label><input type="number" id="gdStall" min="5" max="720" step="5" style="width:84px"><span class="note" id="gdFixCount" title="سقف التدخلات التلقائية اليومي حماية من التكرار"></span></div>
+      <label class="switch"><input type="checkbox" id="gdAutoDirect"><i></i><span>إيقاف وتوجيه تلقائي (يتطلب نموذج صيانة مربوطًا)</span></label>
+      <p class="hint" style="margin-top:8px">عند تفعيل «الإيقاف والتوجيه التلقائي» وربط نموذج صيانة: يوقف الوصي الجلسة التي فيها خطأ متكرر أو عمل متوقف ثم يحقن فيها التوجيه التصحيحي/طلب الإكمال فورًا — لأي محادثة جديدة أو قديمة، مع فترة تهدئة ساعة لكل مساحة عمل وسقف تدخلات يومي. مع تعطيله تبقى كل الاقتراحات معلقة لقرارك اليدوي. باقي الإصلاحات الموضعية (ملفات) تبقى دائمًا بقبولك ومع تراجع.</p>
+      <div class="row"><button type="button" class="ui-btn primary" id="gdSave">حفظ الإعدادات</button><button type="button" class="ui-btn" id="gdScan">فحص فوري الآن</button></div>
+    </div>
+    <div id="gdProposals"></div>
+    <div class="card">
+      <div class="row tight"><h3>عقل الوصي — نموذج التشخيص الذكي</h3><span class="note" id="gdmStatus"></span></div>
+      <p class="hint">لا تستخدم نموذجاً ضعيف الأداء — الوصي يعالج بيئة حساسة. بعد الحفظ يظهر الاسم فقط والمفتاح يبقى عندك محفوظاً تلقائياً. التشخيص الذكي: عند اكتشاف خطأ أحمر يُرسل سياقه للنموذج المفعّل فيعيد سبباً جذرياً وتوجيهاً تصحيحياً — ويظهر اسم النموذج ومزوّده داخل كل تنبيه مع نتيجة الاتصال.</p>
+      <div class="row"><label class="f in" for="gdmSel">النموذج المفعّل</label><select id="gdmSel" class="fit" style="min-width:190px"></select><button type="button" class="ui-btn" id="gdmTestBtn" title="يتصل بالنموذج ويتأكد أنه يعمل — النتيجة تظهر في التنبيه">اختبار الاتصال</button><button type="button" class="ui-btn danger" id="gdmDelBtn">حذف المحدد</button></div>
+      <div class="grid g-third slim"><input type="text" id="gdmName" placeholder="الاسم المعروض: GLM-5.3"><input type="text" id="gdmProvider" placeholder="المزوّد: Zhipu"><input type="text" id="gdmModel" class="ltr" placeholder="معرّف النموذج: glm-5.3"></div>
+      <div class="row"><input type="text" id="gdmUrl" class="ltr grow" placeholder="Base URL: https://api.example.com/v1"><input type="password" id="gdmKey" class="ltr grow" placeholder="مفتاح API — يُحفظ مشفراً ولا يُعرض بعد الحفظ" autocomplete="off"><button type="button" class="ui-btn primary" id="gdmAddBtn" title="يحفظ النموذج ويختبر اتصاله فوراً ويظهر اسمه فقط في القائمة">إضافة وتفعيل</button></div>
+    </div>
+    <div class="card" id="gdLogCard" style="display:none"><h3>سجل الوكيل</h3><div id="gdLog" class="log"></div></div>
+  </section>
+
+  <section class="tab" id="tab-research">
+    <div class="card">
+      <div class="row tight"><h3>وكيل الباحث — معزول عن هارنس</h3><span class="note" id="rsStatus">معطّل</span></div>
+      <p class="hint">يبحث في الويب (GitHub وnpm) عن حلول لهدف تكتبه، ينزّل المرشحين واحدًا تلو الآخر (حد 20 لكل انطلاقة)، يفحص كل مشروع فحصًا أمنيًا ساكنًا دون تشغيله، ثم يقتطف الأجزاء المفيدة ويحذف التنزيل. المقتطفات تُختبر في نسخة تجريبية معزولة ولا تصبح أصلية إلا باعتمادك.</p>
+      <div class="row"><input type="text" id="rsGoal" class="grow" placeholder="اكتب هدف البحث: مثال — مكتبة توليد أصوات إجرائية لـ three.js" title="ماذا يبحث الوكيل؟ كلمات مفتاحية واضحة تعطي أفضل النتائج"><button type="button" class="ui-btn primary" id="rsStart" title="ينطلق فورًا: بحث ← تنزيلات تسلسلية (حد 20) ← فحص أمان ← اقتطاف ← حذف + علامة «تم الانتهاء»">تفعيل وانطلاق</button><button type="button" class="ui-btn danger" id="rsStop" style="display:none">إيقاف</button><button type="button" class="ui-btn" id="rsTrial" title="يفحص المقتطفات في نسخة تجريبية معزولة (تركيب الكود + تقرير) دون لمس أي مشروع">اختبار النسخة التجريبية</button><button type="button" class="ui-btn accent" id="rsApprove" style="display:none">اعتماد كنسخة أصلية</button></div>
+      <p class="note" id="rsProgress"></p>
+    </div>
+    <div class="card flat" id="rsDownloadsCard" style="display:none"><h3>سجل التنزيلات هذه الجولة <span class="note" id="rsCounts"></span></h3><table id="rsTable"><thead><tr><th>المصدر</th><th>النتيجة</th><th>ملاحظات</th></tr></thead><tbody></tbody></table></div>
+    <div class="card" id="rsVersionsCard" style="display:none"><h3>النسخ المعتمدة ودورة الاعتماد</h3><div id="rsVersions"></div><div id="rsApprovals"></div></div>
+    <div class="card" id="rsLogCard" style="display:none"><h3>سجل الباحث</h3><div id="rsLog" class="log"></div></div>
+  </section>
+
+  </div></div>
+</main>
+</div>
+
+<div class="modal-bg" id="modalBg"><div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mhead"><span class="t" id="modalTitle"></span><span id="modalTools"></span><button type="button" class="ui-btn icon" id="modalClose" title="إغلاق"><svg class="ic"><use href="#i-x"/></svg></button></div><div class="mbody" id="modalBody"></div></div></div>
+<div class="pal-bg" id="palBg"><div class="pal" role="dialog" aria-modal="true"><label class="field-ic"><svg class="ic"><use href="#i-search"/></svg><input id="palQ" type="text" autocomplete="off" spellcheck="false" placeholder="اكتب اسم صفحة أو أداة أو مجسم أو إجراء…"></label><div id="palList" role="listbox"></div></div></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="toast" hidden></div>
+
+<script src="/tools/web/hub-texts.js"></script>
+<script src="/tools/web/hub.js"></script>
+<script src="/tools/web/hub-project.js"></script>
+<script src="/tools/web/hub-care.js"></script>
+<script src="/tools/web/hub-models.js"></script>
+<script src="/tools/web/hub-arsenal.js"></script>
+<script src="/tools/web/hub-guide.js"></script>
+<script src="/tools/web/hub-palette.js"></script>
+</body>
+</html>

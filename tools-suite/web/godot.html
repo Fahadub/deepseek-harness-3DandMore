@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Godot Studio</title>
+<style>/*UI_KIT*/</style>
+<link rel="stylesheet" href="/tools/web/godot.css">
+<script>/*UI_BOOT*/</script>
+</head>
+<body>
+<svg hidden aria-hidden="true">
+  <symbol id="g-play" viewBox="0 0 24 24"><path d="M7 4.8v14.4a.9.9 0 0 0 1.4.8l11-7.2a.9.9 0 0 0 0-1.5l-11-7.2A.9.9 0 0 0 7 4.8z"/></symbol>
+  <symbol id="g-pen" viewBox="0 0 24 24"><path d="M4.5 19.5l.9-4L16 4.9a1.6 1.6 0 0 1 2.3 0l.8.8a1.6 1.6 0 0 1 0 2.3L8.5 18.6z"/></symbol>
+  <symbol id="g-film" viewBox="0 0 24 24"><rect x="3.5" y="6" width="12" height="12" rx="2.2"/><path d="M15.5 10.5l5-2.8v8.6l-5-2.8"/></symbol>
+  <symbol id="g-check" viewBox="0 0 24 24"><path d="M12 2.8 19.5 5.6v5.1c0 4.9-3.1 8.9-7.5 10.5-4.4-1.6-7.5-5.6-7.5-10.5V5.6zM8.9 11.6l2.2 2.2 4-4.2"/></symbol>
+  <symbol id="g-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2"/></symbol>
+</svg>
+<main>
+  <section class="top">
+    <div class="bot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7V4.4l2.5 1.3L12 3.4l2.5 2.3L17 4.4V7M5 9.5H3v4.6h2M19 9.5h2v4.6h-2"/><path d="M5 8.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7.2a4.3 4.3 0 0 1-4.3 4.3H9.3A4.3 4.3 0 0 1 5 15.7zM7.2 16.4h2.4v1.4h4.8v-1.4h2.4M12 12v2.1"/><g class="eyes" fill="currentColor" stroke="none"><circle cx="9.2" cy="12" r="1.45"/><circle cx="14.8" cy="12" r="1.45"/></g></svg></div>
+    <div><h1 data-t="title"></h1><p data-t="sub"></p><p id="engine" class="state"></p></div>
+  </section>
+  <section class="card"><h2 data-t="projects"></h2><div id="projects" class="projects"></div>
+    <div class="acts"><button type="button" class="ui-btn accent" id="open"><svg class="ic"><use href="#g-pen"/></svg><span data-t="open"></span></button><button type="button" class="ui-btn" id="run"><svg class="ic"><use href="#g-play"/></svg><span data-t="run"></span></button><button type="button" class="ui-btn" id="record"><svg class="ic"><use href="#g-film"/></svg><span id="recText"></span></button><button type="button" class="ui-btn" id="audit"><svg class="ic"><use href="#g-check"/></svg><span data-t="audit"></span></button></div>
+    <p id="said" role="status"></p><div id="report"></div></section>
+  <section class="card"><h2 data-t="book"></h2><p class="hint" data-t="bookHint"></p><input type="search" id="q" autocomplete="off" data-ph="find"><div id="chapters"></div></section>
+</main>
+<script type="module" src="/tools/web/godot.js"></script>
+</body>
+</html>

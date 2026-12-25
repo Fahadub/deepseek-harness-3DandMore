@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D GLB Viewer</title>
+<style>/*UI_KIT*/</style>
+<link rel="stylesheet" href="/tools/web/glb-viewer.css">
+<script>/*UI_BOOT*/</script>
+<script type="importmap">/*THREE_IMPORTMAP*/</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="info"></div>
+<div id="tools" class="glass" role="toolbar">
+  <button type="button" id="tSpin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12c0 2.2-4 4-9 4s-9-1.8-9-4 4-4 9-4c2.6 0 5 .5 6.6 1.3"/><path d="M19.5 5.5v4h-4"/></svg></button>
+  <button type="button" id="tBones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 5.2a2.2 2.2 0 1 1 2.3 2.3 2.2 2.2 0 1 1-3 2.7l-5.6 5.6a2.2 2.2 0 1 1-2.7 3 2.2 2.2 0 1 1-2.3-2.3 2.2 2.2 0 1 1 3-2.7l5.6-5.6a2.2 2.2 0 0 1 2.7-3z"/></svg></button>
+  <button type="button" id="tWire" data-more><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 21 19H3zM12 3v16M7.5 11h9M7.5 11 12 19l4.5-8"/></svg></button>
+  <button type="button" id="tGrid" data-more><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6h11L21 18H3zM4.8 12h14.4M10 6l-1.5 12M14 6l1.5 12"/></svg></button>
+  <button type="button" id="tShot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.4-2h5.2L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.2"/></svg></button>
+  <button type="button" id="tVideo" data-more><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="12" height="11" rx="2.5"/><path d="m15 11 5.5-3v8L15 13"/></svg></button>
+  <button type="button" id="tHome" data-more><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5.5A1.5 1.5 0 0 1 5.5 4H9M15 4h3.5A1.5 1.5 0 0 1 20 5.5V9M20 15v3.5a1.5 1.5 0 0 1-1.5 1.5H15M9 20H5.5A1.5 1.5 0 0 1 4 18.5V15"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+  <button type="button" id="tFull"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4H20v5.5M9.5 20H4v-5.5M20 4l-6.5 6.5M4 20l6.5-6.5"/></svg></button>
+</div>
+<div id="dock" class="glass">
+  <div id="line">
+    <button type="button" id="play"></button>
+    <input type="range" id="seek" min="0" max="1" step="0.001" value="0" aria-label="time">
+    <span id="time">0.00 / 0.00</span>
+    <button type="button" class="mini" id="speed">1×</button>
+    <button type="button" class="mini" id="repeat"></button>
+    <button type="button" class="mini" id="tour"></button>
+  </div>
+  <div id="clips"></div>
+</div>
+<div id="wait"><div class="cube"></div><div id="waitText"></div><div class="bar free" id="waitBar"><i></i></div></div>
+<div id="flash"></div>
+<script type="module" src="/tools/web/glb-viewer.js"></script>
+</body>
+</html>
